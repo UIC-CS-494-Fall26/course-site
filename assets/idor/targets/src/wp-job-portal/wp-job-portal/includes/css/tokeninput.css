@@ -1,0 +1,76 @@
+ul.wpjobportal-input-list-wpjobportal{overflow: hidden;height: auto !important;height: 1%;width: 200px;border: 1px solid #8496ba;cursor: text;font-size: 12px;font-family: Verdana;min-height: 1px;z-index: 999;margin: 0;padding: 0;background-color: #fff;list-style-type: none;clear: left;}
+ul.wpjobportal-input-list-wpjobportal li input{border: 0;width: 100px;padding: 3px 8px !important;background-color: white;margin: 2px 0;-webkit-appearance: caret;}
+li.wpjobportal-input-token-wpjobportal{overflow: hidden;height: auto !important;height: 15px;margin: 3px;padding: 1px 3px;background-color: #eff2f7;color: #000;cursor: default;border: 1px solid #ccd5e4;font-size: 14px;border-radius: 5px;-moz-border-radius: 5px;-webkit-border-radius: 5px;float: left;}
+li.wpjobportal-input-token-wpjobportal p{display: inline;padding: 0;margin: 0;}
+li.wpjobportal-input-token-wpjobportal span{color: #FFFFFF;margin-left: 5px;font-weight: bold;cursor: pointer;padding:0px 3px;background: #D53438;}
+li.wpjobportal-input-selected-token-wpjobportal{background-color: #5670a6;border: 1px solid #3b5998;color: #fff;}
+ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal{float: left;margin: 0;padding: 0;list-style-type: none;}
+div.wpjobportal-input-dropdown-wpjobportal{position: absolute;width: 40px;background-color: #F8F8F8;overflow: hidden;border-left: 1px solid #ccc;border-right: 1px solid #ccc;border-bottom: 1px solid #ccc;cursor: default;font-size: 11px;font-family: Verdana;z-index: 1;}
+div.wpjobportal-input-dropdown-wpjobportal p{margin: 0;padding: 5px;font-weight: bold;color: #777;}
+div.wpjobportal-input-dropdown-wpjobportal ul{margin: 0;padding: 0;}
+div.wpjobportal-input-dropdown-wpjobportal ul li{background-color: #F8F8F8;padding: 3px;margin: 0;list-style-type: none;display:block;text-align:left;}
+div.wpjobportal-input-dropdown-wpjobportal ul li.wpjobportal-input-dropdown-item-wpjobportal{background-color: #F8F8F8;}
+div.wpjobportal-input-dropdown-wpjobportal ul li em{font-weight: bold;font-style: normal;}
+div.wpjobportal-input-dropdown-wpjobportal ul li.wpjobportal-input-selected-dropdown-item-wpjobportal{background-color: #E6E7E6;color: #000;}
+div#wpjobportal_object_jqueryautocomplete ul.wpjobportal-input-list-wpjobportal,
+div#wpjobportal_object_jqueryautocomplete ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal{margin: 0;padding: 0;width:100%;float:left;}
+td#job_city ul.wpjobportal-input-list-wpjobportal,
+td#vehiclesearchform_regcity ul.wpjobportal-input-list-wpjobportal,
+p#auto ul.wpjobportal-input-list-wpjobportal,
+p#auto1 ul.wpjobportal-input-list-wpjobportal,
+td#dellerform_city ul.wpjobportal-input-list-wpjobportal,
+td#dellermanagerform_city ul.wpjobportal-input-list-wpjobportal,
+td#vehiclealert_city ul.wpjobportal-input-list-wpjobportal,
+span#modsearch_regcity ul.wpjobportal-input-list-wpjobportal,
+span#modsearch_loccity ul.wpjobportal-input-list-wpjobportal,
+span#plug_vehicleform_loccity ul.wpjobportal-input-list-wpjobportal,
+span#plug_vehicleform_regcity ul.wpjobportal-input-list-wpjobportal,
+td#vehiclesearchform_regcity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+p#auto ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+p#auto1 ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+td#dellerform_city ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+td#dellermanagerform_city ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+td#vehiclealert_city ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+td#vehicleform_regcity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+span#modsearch_regcity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+span#modsearch_loccity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+span#plug_vehicleform_loccity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+span#plug_vehicleform_regcity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal,
+td#vehicleform_loccity ul.wpjobportal-input-list-wpjobportal,
+td#vehicleform_loccity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-input-token-wpjobportal{margin: 0;padding: 0;float:left;}
+div#wpjobportal_object_jqueryautocomplete ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+td#vehiclesearchform_regcity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+p#auto ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+p#auto1 ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+td#dellerform_city ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+td#dellermanagerform_city ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+td#vehiclealert_city ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+td#vehicleform_regcity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+span#modsearch_regcity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+span#modsearch_loccity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+span#plug_vehicleform_loccity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+span#plug_vehicleform_regcity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal,
+td#vehicleform_loccity ul.wpjobportal-input-list-wpjobportal li.wpjobportal-input-token-wpjobportal{margin: 1px 3px;padding: 2px 8px;background:#F2F3F3;border: 1px solid #BDBFC1;}
+div#filter_outer div#filter_inner button{float: right;margin: 8px 8px 0 8px;}
+div#wpjobportal_object_jqueryautocomplete{float:left;position:relative;width:80%}
+span#wpjobportal_object_jqueryautocomplete,div#wpjobportal_object_jqueryautocomplete_left{display: inline;float:left;margin-right: 5px;line-height: 40px;}
+div#wpjobportal_object_jqueryautocomplete_left{width:80%;}
+span#wpjobportal_object_jqueryautocomplete{line-height: 28px;}
+span#modsearch_regcity ul.wpjobportal-input-list-wpjobportal{overflow: hidden;height: auto !important;height: 1%;width: 90%;border: 1px solid #8496ba;cursor: text;font-size: 12px;font-family: Verdana;min-height: 1px;z-index: 999;margin: 0;padding: 0;background-color: #fff;list-style-type: none;clear: left;}
+span#plug_vehicleform_loccity ul.wpjobportal-input-list-wpjobportal{overflow: hidden;height: auto !important;height: 1%;width: 90%;border: 1px solid #8496ba;cursor: text;font-size: 12px;font-family: Verdana;min-height: 1px;z-index: 999;margin: 0;padding: 0;background-color: #fff;list-style-type: none;clear: left;}
+span#modsearch_loccity ul.wpjobportal-input-list-wpjobportal{overflow: hidden;height: auto !important;height: 1%;width: 90%;border: 1px solid #8496ba;cursor: text;font-size: 12px;font-family: Verdana;min-height: 1px;z-index: 999;margin: 0;padding: 0;background-color: #fff;list-style-type: none;clear: left;}
+span#plug_vehicleform_regcity ul.wpjobportal-input-list-wpjobportal{overflow: hidden;height: auto !important;height: 1%;width: 90%;border: 1px solid #8496ba;cursor: text;font-size: 12px;font-family: Verdana;min-height: 1px;z-index: 999;margin: 0;padding: 0;background-color: #fff;list-style-type: none;clear: left;}
+div#jsauto_comparevehiclelist img.jsauto_comparevehiclelistimage{float:left;margin-right:5px;}
+span#jsauto_comparevehiclelisttitle{width:100%;float:left;white-space:nowrap;overflow:hidden;font-size: 10px;color:#000000;background:none;font-weight:normal;}
+span#jsauto_comparevehiclelistmodel{width:100%;float:left;white-space:nowrap;overflow:hidden;font-size:9px;color:#545454;font-weight:normal;background:none;}
+span#jsauto_comparevehiclelistprice{width:100%;float:left;white-space:nowrap;overflow:hidden;font-size:8px;color: #3F4040;background:none;font-weight:normal;}
+p#auto,p#auto1{margin: 0;padding: 0;}
+p#auto ul.wpjobportal-input-list-wpjobportal li{position: relative;}
+p#auto1 ul.wpjobportal-input-list-wpjobportal li{position: relative;}
+p#auto span.wpjobportal-input-delete-token-wpjobportal{position:absolute;top: 5px;right:2px;}
+p#auto1 span.wpjobportal-input-delete-token-wpjobportal{position:absolute;top: 5px;right:2px;}
+p#auto ul.wpjobportal-input-list-wpjobportal{width:250px;}
+p#auto1 ul.wpjobportal-input-list-wpjobportal{width:250px;}
+div#jsauto_comparevehiclelist table#wpjobportal_comparevehiclelisttable tr td{padding: 0;margin: 0;}
+ul.wpjobportal-input-list-wpjobportal {overflow: hidden;border: 1px solid #d4d4d5;cursor: text;font-family: Verdana;margin: 0;padding:7px 0;background-color: #fff;list-style-type: none;clear: left;width: auto;}
+.filter-buttons{width:100%;}

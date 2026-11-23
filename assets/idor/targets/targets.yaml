@@ -1,0 +1,60 @@
+# Targets for the IDOR / broken-object-level-authorization hunt.
+# Every CVE below was checked against the NVD record on 2026-11-23, and its
+# vulnerable and fixed versions were confirmed downloadable. `reproduced` turns
+# true only after a safe cross-account read shows a vulnerable-vs-fixed difference.
+#
+# `kind` is horizontal (read another user's object) or vertical (reach a function
+# above your role). `context` maps each target to a row of the "Where IDOR hides"
+# slide. The answer key lives in ../../idor-key/.
+
+- name: wp-job-portal
+  cve: CVE-2026-12397
+  cwe: CWE-639
+  app: WP Job Portal (WordPress plugin, PHP)
+  slug: wp-job-portal
+  vulnerable: "2.5.4"
+  fixed: "2.5.5"
+  kind: horizontal
+  auth: authenticated (subscriber, self-registerable)
+  object: an employer's contact email, by job id
+  context: an AJAX request parameter (job id)
+  reproduced: false
+
+- name: filebird
+  cve: CVE-2025-26977
+  cwe: CWE-639
+  app: FileBird (WordPress plugin, PHP)
+  slug: filebird
+  vulnerable: "6.4.2.1"
+  fixed: "6.4.6"
+  kind: horizontal
+  auth: authenticated (contributor or higher)
+  object: a media folder, by a user-controlled key
+  context: a POST body field (folder id)
+  reproduced: false
+
+- name: broken-link-checker
+  cve: CVE-2025-4047
+  cwe: CWE-862
+  app: Broken Link Checker (WordPress plugin, PHP)
+  slug: broken-link-checker
+  vulnerable: "2.4.4"
+  fixed: "2.4.5"
+  kind: vertical
+  auth: authenticated (subscriber)
+  object: the plugin's link status, via admin-only AJAX actions
+  context: an AJAX action with no capability check
+  reproduced: false
+
+- name: typebot
+  cve: CVE-2025-64706
+  cwe: CWE-639
+  app: Typebot (standalone chatbot builder, Node / TypeScript)
+  repo: https://github.com/baptisteArno/typebot.io
+  vulnerable: "v3.12.0"
+  fixed: "v3.13.0"
+  kind: horizontal
+  auth: authenticated (any workspace user)
+  object: another user's API token, by id
+  context: a REST route parameter (token id)
+  reproduced: false
