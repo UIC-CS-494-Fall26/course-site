@@ -74,6 +74,7 @@ Securing AI Agents: Foundations, Frameworks, and Real-World Deployment - Ken Hua
 |16 Nov 26 | 24. Lecture 24 -  Parameter Tampering Hunting with LLMs| [Slides](slides/lec24.pdf)  |
 |18 Nov 26 | 25. Lecture 25 -  SQL Injection Hunting with LLMs| [Slides](slides/lec25.pdf)  |
 |23 Nov 26 | 26. Lecture 26 -  IDOR/BOLA Hunting with LLMs| [Slides](slides/lec26.pdf)  |
+|23 Nov 26 | 27. Lecture 27 -  Course and Exam Review| [Slides](slides/lec27.pdf)  |
 
 
 
